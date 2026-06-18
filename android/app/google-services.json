@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992679161799",
+    "project_id": "elite-ai-app",
+    "storage_bucket": "elite-ai-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992679161799:android:d1313260091a65715e73e2",
+        "android_client_info": {
+          "package_name": "com.example.eliteaiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyFc7vhOfuu288GoZxgaSAi7ETuKm_itU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "elite-ai-app",
+          "appId": "1:992679161799:android:d1313260091a65715e73e2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "elite-ai-app",
+          "configurations": {
+            "android": "1:992679161799:android:d1313260091a65715e73e2",
+            "ios": "1:992679161799:ios:a3ff81726905c3e15e73e2",
+            "macos": "1:992679161799:ios:a3ff81726905c3e15e73e2",
+            "web": "1:992679161799:web:5f707c2eee7704545e73e2",
+            "windows": "1:992679161799:web:58f04b9ce89e79465e73e2"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
